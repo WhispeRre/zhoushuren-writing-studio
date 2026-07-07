@@ -4,10 +4,10 @@
   "description": "Agent-ready writing studio for Claude Code, Claude CLI, Codex CLI, Chinese WeChat articles, English essays, research writing, human voice editing, source-bound data storytelling, and statistical graphics.",
   "author": {
     "name": "Zhoushuren Writing Studio",
-    "url": "https://github.com/example/zhoushuren-writing-studio"
+    "url": "https://github.com/WhispeRre/zhoushuren-writing-studio"
   },
-  "homepage": "https://github.com/example/zhoushuren-writing-studio",
-  "repository": "https://github.com/example/zhoushuren-writing-studio",
+  "homepage": "https://github.com/WhispeRre/zhoushuren-writing-studio",
+  "repository": "https://github.com/WhispeRre/zhoushuren-writing-studio",
   "license": "MIT",
   "keywords": [
     "writing",
@@ -33,7 +33,7 @@
       "Edit",
       "Visualize"
     ],
-    "websiteURL": "https://github.com/example/zhoushuren-writing-studio",
+    "websiteURL": "https://github.com/WhispeRre/zhoushuren-writing-studio",
     "defaultPrompt": [
       "Turn this topic into a publish-ready WeChat article.",
       "Rewrite this essay with stronger human voice.",

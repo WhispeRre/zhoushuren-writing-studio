@@ -59,13 +59,13 @@ This repository is packaged for both marketplace-style plugin installation and d
 Codex / OpenAI-style marketplace:
 
 ```bash
-codex plugin marketplace add https://github.com/example/zhoushuren-writing-studio
+codex plugin marketplace add https://github.com/WhispeRre/zhoushuren-writing-studio
 ```
 
 Claude-style marketplace:
 
 ```bash
-claude plugin marketplace add https://github.com/example/zhoushuren-writing-studio
+claude plugin marketplace add https://github.com/WhispeRre/zhoushuren-writing-studio
 ```
 
 If your agent does not support plugin marketplaces yet, point it at:

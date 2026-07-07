@@ -67,13 +67,13 @@ plugins/zhoushuren-writing-studio/skills/zhoushuren-writing-studio
 Codex / OpenAI 风格 marketplace：
 
 ```bash
-codex plugin marketplace add https://github.com/example/zhoushuren-writing-studio
+codex plugin marketplace add https://github.com/WhispeRre/zhoushuren-writing-studio
 ```
 
 Claude 风格 marketplace：
 
 ```bash
-claude plugin marketplace add https://github.com/example/zhoushuren-writing-studio
+claude plugin marketplace add https://github.com/WhispeRre/zhoushuren-writing-studio
 ```
 
 插件文件：
