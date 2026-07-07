@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360">
+  <rect width="1000" height="360" fill="#FFFDF8"/>
+  <path d="M120 190h760" stroke="#1F1B18" stroke-width="5"/>
+  <g font-family="Arial, sans-serif" fill="#1F1B18">
+    <circle cx="180" cy="190" r="16" fill="#7A1F1F"/>
+    <text x="140" y="145" font-size="24" font-weight="700">事件</text>
+    <text x="120" y="235" font-size="18">[TK: date]</text>
+    <circle cx="500" cy="190" r="16" fill="#7A1F1F"/>
+    <text x="430" y="145" font-size="24" font-weight="700">市场反应</text>
+    <text x="440" y="235" font-size="18">[TK: source]</text>
+    <circle cx="820" cy="190" r="16" fill="#7A1F1F"/>
+    <text x="755" y="145" font-size="24" font-weight="700">长期验证</text>
+    <text x="760" y="235" font-size="18">能力 / 生态 / 使用</text>
+  </g>
+</svg>

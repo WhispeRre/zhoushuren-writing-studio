@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620">
+  <rect width="1000" height="620" fill="#FFFDF8"/>
+  <text x="60" y="72" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#191714">Infrastructure Pressure Atlas</text>
+  <g transform="translate(70 130)" font-family="Arial, sans-serif">
+    <rect width="250" height="150" rx="14" fill="#F3E5D8" stroke="#191714" stroke-width="4"/>
+    <text x="24" y="58" font-size="26" font-weight="700">Power</text>
+    <text x="24" y="100" font-size="18">load growth / timing</text>
+    <rect x="300" width="250" height="150" rx="14" fill="#FFFFFF" stroke="#191714" stroke-width="4"/>
+    <text x="324" y="58" font-size="26" font-weight="700">Grid</text>
+    <text x="324" y="100" font-size="18">interconnection queue</text>
+    <rect x="600" width="250" height="150" rx="14" fill="#FFFFFF" stroke="#191714" stroke-width="4"/>
+    <text x="624" y="58" font-size="26" font-weight="700">Permits</text>
+    <text x="624" y="100" font-size="18">land / cooling / public process</text>
+    <path d="M250 75h50M550 75h50" stroke="#7A1F1F" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <text x="70" y="520" font-family="Arial, sans-serif" font-size="22" fill="#6C6258">Sample visual. Replace labels and source notes with verified project data.</text>
+</svg>

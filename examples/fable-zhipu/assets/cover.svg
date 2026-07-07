@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 511">
+  <rect width="1200" height="511" fill="#F7F1E8"/>
+  <rect x="72" y="70" width="1056" height="370" rx="24" fill="#FFFDF8" stroke="#1F1B18" stroke-width="6"/>
+  <text x="118" y="150" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#1F1B18">供应风险重新定价</text>
+  <text x="118" y="205" font-family="Arial, sans-serif" font-size="22" fill="#7A1F1F">示例封面 / replace with project-specific visual</text>
+  <g transform="translate(630 120)">
+    <rect width="380" height="72" rx="10" fill="#F3E5D8" stroke="#1F1B18" stroke-width="4"/>
+    <text x="28" y="46" font-family="Arial, sans-serif" font-size="24" fill="#1F1B18">外部冲击</text>
+    <path d="M190 94v60" stroke="#7A1F1F" stroke-width="8" stroke-linecap="round"/>
+    <rect y="170" width="380" height="72" rx="10" fill="#FFFFFF" stroke="#1F1B18" stroke-width="4"/>
+    <text x="28" y="216" font-family="Arial, sans-serif" font-size="24" fill="#1F1B18">供应可控性</text>
+  </g>
+  <text x="118" y="386" font-family="Arial, sans-serif" font-size="24" fill="#1F1B18">能力 / 生态 / 长期使用</text>
+</svg>

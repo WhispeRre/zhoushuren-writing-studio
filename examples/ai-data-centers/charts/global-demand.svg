@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560">
+  <rect width="1000" height="560" fill="#FFFDF8"/>
+  <text x="60" y="70" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#191714">Demand Moves Faster Than Infrastructure</text>
+  <g transform="translate(90 120)" font-family="Arial, sans-serif">
+    <line x1="0" y1="320" x2="800" y2="320" stroke="#191714" stroke-width="3"/>
+    <line x1="0" y1="40" x2="0" y2="320" stroke="#191714" stroke-width="3"/>
+    <path d="M0 300 C180 270 280 230 400 170 S650 85 800 60" fill="none" stroke="#7A1F1F" stroke-width="8"/>
+    <path d="M0 305 C220 300 360 285 510 250 S690 220 800 190" fill="none" stroke="#1F1B18" stroke-width="6" stroke-dasharray="12 12"/>
+    <text x="540" y="95" font-size="22" fill="#7A1F1F">new load</text>
+    <text x="570" y="235" font-size="22" fill="#1F1B18">infrastructure response</text>
+    <text x="0" y="365" font-size="18" fill="#6C6258">Sample chart. Replace with sourced data.</text>
+  </g>
+</svg>

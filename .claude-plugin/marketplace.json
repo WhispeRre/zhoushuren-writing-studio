@@ -1,0 +1,20 @@
+{
+  "name": "zhoushuren-writing-studio",
+  "interface": {
+    "displayName": "Zhoushuren Writing Studio"
+  },
+  "plugins": [
+    {
+      "name": "zhoushuren-writing-studio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/zhoushuren-writing-studio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

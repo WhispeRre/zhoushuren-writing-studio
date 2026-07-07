@@ -1,0 +1,45 @@
+{
+  "name": "zhoushuren-writing-studio",
+  "version": "1.0.0",
+  "description": "Agent-ready writing studio for Claude Code, Claude CLI, Codex CLI, Chinese WeChat articles, English essays, research writing, human voice editing, source-bound data storytelling, and statistical graphics.",
+  "author": {
+    "name": "Zhoushuren Writing Studio",
+    "url": "https://github.com/example/zhoushuren-writing-studio"
+  },
+  "homepage": "https://github.com/example/zhoushuren-writing-studio",
+  "repository": "https://github.com/example/zhoushuren-writing-studio",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "wechat",
+    "medium",
+    "claude-code",
+    "claude-cli",
+    "codex-cli",
+    "data-storytelling",
+    "statistical-graphics",
+    "human-voice"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Zhoushuren Writing Studio",
+    "shortDescription": "Publish-ready Chinese and English writing workflow for agents.",
+    "longDescription": "A unified editorial workflow for Claude Code, Claude CLI, Codex CLI, Chinese WeChat articles, English essays, research writing, human voice editing, source-bound data storytelling, statistical graphics, cover design, and platform-ready publishing packages.",
+    "developerName": "Zhoushuren Writing Studio",
+    "category": "Productivity",
+    "capabilities": [
+      "Write",
+      "Research",
+      "Edit",
+      "Visualize"
+    ],
+    "websiteURL": "https://github.com/example/zhoushuren-writing-studio",
+    "defaultPrompt": [
+      "Turn this topic into a publish-ready WeChat article.",
+      "Rewrite this essay with stronger human voice.",
+      "Create a research article with source-backed charts."
+    ],
+    "brandColor": "#7A1F1F",
+    "logo": "./assets/logo.svg"
+  }
+}
