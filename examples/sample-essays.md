@@ -1,57 +1,77 @@
-# Sample Essay Patterns
+# Sample Essays
 
-These samples show reusable article shapes. Replace every topic-specific detail with the user's material and verified sources.
+Fictional examples for inspecting structure and voice.
 
-## Chinese WeChat Finance / Tech
+## Sample 1: Product / Technology Essay
 
-```markdown
-# [事件], [公司/行业] 要重新计算 [代价]
+# The Best AI Tools Start After the Answer
 
-[具体动作、时间点或反常数字。]
+The first useful AI tools I used did not make meetings disappear.
 
-这不是一次普通的 [发布/融资/监管/产品更新]。
+They made the meeting shorter.
 
-我的判断是: [一句可争辩判断]。
+That distinction matters. A lot of software still treats the answer as the finish line. Ask a question, get a summary, copy the result somewhere else, and continue doing the actual work in another tab.
 
-## 01 [旧认知开始失效]
+But most work does not end when a person gets an answer. It ends when a decision moves.
 
-[事实句。解释句。判断句。]
+## The handoff is where the time goes
 
-## 02 [真正变化的是机制]
+A product manager looking for customer feedback needs more than a summary. She needs to know which complaints are new, which ones came from high-value accounts, which ones match open tickets, and which ones should change the roadmap.
 
-[谁改变行为, 为什么现在改变, 代价转移到哪里。]
+The answer is useful. The handoff is expensive.
 
-## 03 [证据支持到哪里, 边界在哪里]
+This is where many AI products still feel unfinished. They can explain the problem, but they do not yet sit close enough to the place where the next action happens.
 
-[来源、数字、案例、反方、限制。]
+## The next interface is a work surface
 
-## 04 [留下的判断]
+The strongest AI products will look less like chat boxes and more like work surfaces.
 
-[收束到商业代价、组织选择、公共影响或行业位置。]
-```
+A search result becomes a comparison table. A meeting summary becomes a follow-up sequence. A customer complaint becomes a product note with sources attached.
 
-## English Medium / Substack
+The model matters. The surface around the model may matter more.
 
-```markdown
-# [Concrete Title With Tension]
+## The test is simple
 
-[A specific moment, contradiction, or observation.]
+The question is not whether the tool can produce a good paragraph.
 
-The useful point is not that [topic] is new. It is that [behavior/cost/decision] has changed.
+The question is whether the user has to copy that paragraph into five other places before anything changes.
 
-## The old model worked until it met [constraint]
+If the answer is yes, the product is still waiting for its real interface.
 
-[Explain old belief and why it once made sense.]
+## Sample 2: Founder / Operator Note
 
-## The cost was hiding in [place]
+# The Calendar Was The Real Roadmap
 
-[Mechanism and example.]
+For a long time, I thought our roadmap lived in the product doc.
 
-## What still breaks
+Then I looked at the calendar.
 
-[Boundary conditions and uncertainty.]
+The calendar was more honest. It showed which customers kept pulling us into calls, which problems needed three people to explain, and which features looked small until they started eating whole afternoons.
 
-## The smaller truth
+Roadmaps are where teams express intent. Calendars are where intent meets cost.
 
-[Ending that belongs only to this essay.]
-```
+## The feature was not the problem
+
+The feature request sounded reasonable: give managers a weekly summary.
+
+We built the first version quickly. It was accurate enough. It looked clean enough. It even got a few polite compliments.
+
+Then nobody used it.
+
+The issue was not the summary. The issue was timing. By the time the summary arrived, managers had already made the decisions it was supposed to inform.
+
+## We moved closer to the decision
+
+The second version did less.
+
+It showed only three changes since the last meeting. It appeared before the manager wrote the agenda. It linked back to the original notes, so people could check the context without asking another teammate.
+
+That version worked better because it stopped trying to be impressive.
+
+It became useful.
+
+## The lesson
+
+I still like roadmaps. They force choices.
+
+But when a roadmap and a calendar disagree, I trust the calendar first. It shows where the organization is already paying interest.

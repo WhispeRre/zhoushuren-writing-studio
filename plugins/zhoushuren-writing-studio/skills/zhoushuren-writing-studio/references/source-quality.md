@@ -47,7 +47,7 @@ If studying style, only sample writing from strong publications or writers relev
 Examples:
 
 - Medium/Substack: top essays from known writers, editors, founders, operators, researchers, or publications.
-- Business/technology: high-signal business, technology, financial, product, research, or founder writing.
+- Business/technology: Bloomberg, The Information, Stratechery, The Atlantic, Wired, FT, The Economist, a16z, First Round Review, Lenny's Newsletter, Every, Not Boring, or equivalent high-signal sources.
 - Academic/research: papers, labs, university publications, or reputable research institutes.
 
 Do not imitate surface style. Extract writing moves: opening, structure, evidence rhythm, sentence texture, and ending.

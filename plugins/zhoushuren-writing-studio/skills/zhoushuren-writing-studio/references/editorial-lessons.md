@@ -2,39 +2,44 @@
 
 Use this file as the memory of hard-won editorial corrections. These rules apply to Chinese and English outputs.
 
-## 1. The Root Is The Article
+## 1. The Root Is The Article, Not The README
 
-- A polished package cannot rescue weak content.
-- The article needs a `刺点`, a title with tension, and a structure that advances the argument.
+- A polished README cannot rescue weak content.
+- The article needs a stance, a title with tension, and a structure that advances the argument.
 - Do not flatten controversial topics into neutral summaries.
-- If the article has no point of view, stop polishing and rebuild the `骨架`.
+- If the article has no point of view, stop polishing and rebuild the spine.
 
 ## 2. Titles Must Carry Search And Desire
 
-- Preserve the user's sharper title direction when it has more tension than the draft.
-- A strong title should contain actor, event, consequence, and unresolved question.
+- Use the user's intended title direction when it is sharper than the draft.
+- A strong title should contain the actor, event, consequence, and unresolved question.
 - Keep search terms visible when discovery matters: company names, product names, platform names, and category words.
-- Avoid vague titles such as "a new era", "rethinking X", "未来已来", or "值得关注".
+- Avoid vague titles such as "a new era," "rethinking X," or "what it means."
+- Do not replace a user-provided sharp title with a safer analytical headline.
+
+Example:
+
+```text
+Fable 5 被封禁，智谱冲万亿。中国模型登顶日即将来临？
+```
 
 ## 3. No Invented Strategic Frames
 
-Do not invent terms the article does not support.
+Do not invent terms that the article does not support.
 
 Reject:
-
+- backup model
+- dual-vendor era
+- model procurement entering a new age
 - route layer
 - supply router
-- second-supplier era
-- architecture moat
-- universal workflow revolution
-- generic replacement narrative
+- generic "second supplier" logic
 
 If the source material supports only a market narrative, write the market narrative. If it supports product architecture, then write architecture.
 
 ## 4. Anti-AI Prose Rules
 
 Remove:
-
 - "不是 A, 而是 B" scaffolding
 - "not only X, but also Y" scaffolding
 - "立场:" labels inside covers or pull quotes
@@ -42,7 +47,6 @@ Remove:
 - phrases that sound like a model proving it can reason
 
 Prefer:
-
 - direct judgment
 - concrete actor behavior
 - verifiable facts
@@ -54,7 +58,6 @@ Prefer:
 WeChat quality is mostly typography, spacing, image placement, and reading breath.
 
 Rules:
-
 - First screen must show cover, headline, deck, and a clear conflict.
 - Body font must be large enough for phone reading.
 - Paragraph rhythm should vary; no long gray wall of text.
@@ -63,11 +66,10 @@ Rules:
 
 ## 6. Cover Images Must Not Lower The Article
 
-A cover must win the first glance. It should not force the reader to decode a private metaphor.
+A cover must win the first glance. It should not force the reader to decode an abstract system.
 
 Reject immediately:
-
-- literal mountain / flag / summit graphics unless the article is truly about those objects
+- literal mountain / flag / summit graphics unless the article is truly about a mountain or expedition
 - cheap arrows that pretend to show momentum
 - generic node maps
 - abstract route diagrams that only the author understands
@@ -76,13 +78,14 @@ Reject immediately:
 - "stance:" boxes or other essay-outline labels
 
 Prefer:
-
 - strong title zone
 - one visual conflict
 - 2-3 article-specific signals
 - editorial information board
-- document / stamp / filing / market tape when the story is regulatory or financial
+- redaction / stamp / filing / market tape when the story is regulatory or financial
 - restrained color and generous negative space
+
+For a finance / tech event cover, a clean information board often beats a metaphor.
 
 ## 7. Visual Style Must Follow The Story
 
@@ -98,17 +101,15 @@ Prefer:
 Statistical visuals can be creative, but only when the data supports it.
 
 Use:
-
 - annotated slope charts
 - small-multiple panels
 - heatmaps
 - bubble networks
 - calendar / timeline distributions
 - evidence maps
-- term-frequency visuals when language is the subject
+- word clouds only when text frequency is the subject
 
 Avoid:
-
 - charts added to look serious
 - unsupported numbers
 - overpacked dashboards
@@ -120,7 +121,6 @@ Avoid:
 When background research is needed, use top-tier sources only.
 
 Allowed:
-
 - official company posts and docs
 - regulators and public agencies
 - filings, court records, standards bodies
@@ -128,7 +128,6 @@ Allowed:
 - reputable named reporting
 
 Rejected:
-
 - SEO summaries
 - repost farms
 - unsourced stats pages
@@ -138,7 +137,6 @@ Rejected:
 ## 10. Unified Skill Scope
 
 This is one writing studio:
-
 - Chinese WeChat
 - English Medium / Substack
 - research notes

@@ -1,31 +1,31 @@
 ---
 name: zhoushuren-writing-studio
-description: Use when producing publish-ready Chinese or English writing packages, including WeChat articles, Medium/Substack essays, research notes, op-eds, speeches, memos, source-bound rewriting, AI-feel reduction, data storytelling, charts, covers, HTML previews, and release-ready publishing notes.
+description: Produce publish-ready Chinese and English writing packages across WeChat articles, Medium/Substack essays, research notes, founder memos, op-eds, speeches, data storytelling, statistical graphics, and platform-ready HTML. Use this unified workflow for writing, rewriting, sourcing, lowering AI feel, creating visuals, and packaging final articles for Claude Code, Claude CLI, Codex CLI, and local agents.
 ---
 
-# Zhoushuren Writing Studio / 周树人写作工坊
+# Zhoushuren Writing Studio
 
-Turn a rough topic, draft, note set, transcript, source bundle, or research question into a publish-ready writing package.
+This workflow turns a rough idea, draft, notes, transcript, outline, or research question into a publish-ready writing package.
 
-This skill treats Chinese and English writing as one editorial system. Select modules by language, platform, article type, evidence need, and visual need.
+Treat Chinese and English work as modules inside one editorial system. Select modules by platform, language, article type, and visual need.
 
-## Deliverables
+## Main Deliverables
 
-- `final.md`: publish-ready article, essay, memo, speech, op-ed, or research note.
-- Platform preview: `wechat-ready.html`, `medium-ready.html`, or clean article HTML.
-- Visuals: `assets/*.svg`, `charts/*.svg`, cover, timeline, mechanism diagram, evidence card, data chart, map, or statistical atlas.
-- `publishing-note.md` or `发布说明.txt`: title options, deck, summary, social copy, source cautions, visual notes, unresolved placeholders, and release QA statement.
+- `final.md`: publish-ready article, essay, memo, speech, or research note.
+- platform HTML: `wechat-ready.html`, `medium-ready.html`, or clean web preview.
+- visuals: `assets/*.svg`, `charts/*.svg`, cover, mechanism diagram, source-backed chart, statistical atlas, timeline, map, or data card.
+- `publishing-note.md`: title options, subtitle/deck, social copy, source cautions, visual notes, AI-feel cleanup notes.
 
-## Module Selection
+## 0. Select Modules
 
 Always read the relevant modules before writing.
 
 For every task:
 
 - `references/source-quality.md` before any background search.
-- `references/human-voice.md` before rewriting or AI-feel cleanup.
+- `references/human-voice.md` before rewriting.
 - `references/editorial-lessons.md` before drafting, titling, or designing visuals.
-- `references/visual-production.md` before covers, diagrams, charts, or HTML visuals.
+- `references/visual-production.md` before any cover, chart, diagram, or image.
 - `references/editorial-qa.md` before delivery.
 
 For Chinese WeChat:
@@ -48,129 +48,134 @@ For final release:
 
 - `references/release-gate.md`
 
-## 1. Find The Sting
+## 1. Build The Spine
 
-Before polishing, extract:
+Extract:
 
 - target language and platform
-- reader and reading situation
-- `刺点`: the conflict, anomaly, cost, or misread that makes the piece worth reading
-- `骨架`: one arguable judgment
-- `证据链`: facts, names, dates, numbers, sources, scenes, and counterpoints
+- intended reader
+- core claim
+- arguable stance
 - title direction and search terms
-- source needs and missing specifics
+- facts, dates, names, numbers
+- source needs
+- examples and scenes
 - visual opportunities
-- lines that sound assembled by AI
+- phrases that sound AI-generated
 
-Write the central judgment in one sentence. If it reads like "this trend matters", "值得关注", "机遇与挑战并存", or "the future is uncertain", rebuild the argument before polishing.
+Before drafting, write the stance in one sentence. If it reads like "this trend is important," "值得关注," or "there are opportunities and challenges," rebuild the argument before polishing.
+
+If the user gives a sharper title direction, preserve its tension and keywords. Do not smooth it into a safer generic title.
 
 ## 2. Choose The Format
 
 Pick one primary format:
 
 - Chinese WeChat finance / technology article
-- Chinese commentary or public-issue essay
 - English Medium / Substack essay
 - research-backed article
 - data-led report
-- founder / operator note
+- founder/operator note
 - executive memo
 - op-ed
 - speech or keynote draft
 - product / technology essay
 - narrative argument
 
-The format controls the opening, evidence density, paragraph rhythm, visual density, and ending.
+The format controls the opening, section rhythm, evidence density, visual density, and ending.
 
 ## 3. Research With Source Discipline
 
 Use research only when it materially improves the piece.
 
-Prefer:
+Allowed:
 
 - primary sources
-- official announcements and documentation
-- public filings, court records, and regulators
-- official datasets and research institutions
+- official announcements
+- public filings
 - reputable named reporting
-- recognized experts' books, speeches, interviews, or essays
+- official datasets
+- research institutions
 
-Reject:
+Rejected:
 
 - generic SEO pages
 - unsourced blogs
+- random statistics
 - repost farms
-- random statistics pages
 - AI summaries
-- screenshots without original source trail
 
-Every number used in the article, title, cover, caption, or visual must have a source and date.
+Every number used in the article or visual must have a source and date.
 
 ## 4. Write And Rewrite
 
 Rules:
 
-- Open with something concrete: action, scene, number, time point, or contradiction.
-- Keep one central `骨架`.
-- Let sections climb an information ladder.
-- Use examples before broad claims.
+- Open with something concrete.
+- Keep one central spine.
+- Let paragraphs vary in length.
 - Prefer concrete verbs over abstract nouns.
-- Keep the writer's judgment visible.
+- Use examples before broad claims.
+- Keep the writer's point of view visible.
 - Remove generic AI scaffolding.
-- Do not balance the piece into bland neutrality.
-- Do not invent strategy, product, or architecture language that the sources do not support.
+- Do not overbalance the argument into bland neutrality.
+- Do not invent strategic frames that the sources and article do not support.
 
 ## 5. Visuals And Charts
 
-Visuals must carry a job, not decoration.
+Visuals are shared across Chinese and English work. Statistical graphics, covers, timelines, mechanism diagrams, and source-backed charts are available to both.
 
-Before making any visual:
+Before making a visual:
 
-1. Write `图的职责` in one sentence.
-2. Pick a visual direction from the article's topic, tone, and evidence.
-3. Choose the visual type: cover, chart, timeline, mechanism, evidence card, workflow, comparison, or map.
-4. Sketch 3-6 nodes, numbers, cards, or labels.
-5. Build SVG/HTML/image output.
-6. Check mobile readability at about 390px width.
+1. Write the visual job in one sentence.
+2. Choose a direction from article content.
+3. Pick the visual type.
+4. Sketch 3–5 nodes, numbers, or cards.
+5. Build the SVG/HTML.
+6. Check readability at mobile width.
 
-Do not default to dark technology visuals, purple gradients, generic node maps, mountains, flags, rockets, or cheap up-arrows. Use them only when the article literally earns that metaphor.
+Hard rule: do not default to dark background. Dark visuals are allowed only when the article's subject, tone, and metaphor justify them.
 
-## 6. Package For The Platform
+For research-led articles, consider one hero statistical graphic when the reader needs to see a system rather than one metric.
+
+Cover rule: the cover must be understood in 3 seconds on a phone. Avoid literal mountain / flag / summit graphics, generic route maps, cheap arrows, and abstract node diagrams unless the article itself demands that metaphor.
+
+## 6. Platform Packaging
 
 Produce:
 
-- primary title and alternates
-- subtitle / deck
-- platform preview summary
+- primary title
+- alternate titles
+- subtitle/deck
+- platform-specific preview description
 - social teaser
 - suggested tags or WeChat summary
-- source table when research was used
-- visual list with source or production notes
-- unresolved placeholders and sensitive wording cautions
+- source table if research was used
+- visual list and source notes
 
-## 7. QA Before Delivery
+## 7. QA
 
-The package is not done until:
+The piece is not done until:
 
-- the `刺点` is visible
-- the `骨架` is arguable
+- the stance is clear
 - the opening earns attention
-- every section advances the argument
-- every strong claim is sourced or marked
+- each section advances the argument
+- no unsupported claims remain
 - no paragraph feels like generic AI filler
 - data sources are listed when used
 - visuals match the article direction
 - charts clarify the argument
-- mobile preview is readable
-- the ending lands with a judgment, not a summary
+- cover does not lower the article's perceived quality
+- platform preview reads well on mobile
+- the ending lands with a thought, not a summary
 
 ## Hard Rules
 
-1. Do not invent facts, quotes, numbers, sources, interviews, or personal experiences.
+1. Do not invent facts, quotes, numbers, sources, or personal experiences.
 2. Mark missing specifics as `[TK]` or `◻◻`.
-3. Use top-tier sources only when background search is needed.
+3. Background search must use top-tier sources only.
 4. Remove obvious AI sentence scaffolds.
 5. Never use visuals as decoration.
 6. Never default to one visual style across projects.
-7. Never use unsupported strategy, product, or architecture labels to make the article sound deeper.
-8. If AI assistance materially shaped the article and the target platform requires disclosure, note it in the publishing note.
+7. Never use unsupported architecture/product language to make the article sound deeper.
+8. If AI assistance materially shaped the article and the target platform requires disclosure, note it in `publishing-note.md`.

@@ -1,51 +1,48 @@
-# Editorial QA / 编辑质检
+# Editorial QA
 
-Run this before delivery.
+Use this before delivery.
 
 ## Content
 
-- Is the `刺点` visible in the title, deck, or opening?
-- Is the `骨架` arguable?
-- Does each section advance the information ladder?
-- Are strong claims supported by source material or placeholders?
-- Are names, dates, numbers, product claims, and quotes verified?
-- Are caveats close to the claims they limit?
-- Does the ending land with a judgment instead of a summary?
+- [ ] The central claim is clear in one sentence.
+- [ ] The piece has a visible stance that a smart reader could argue with.
+- [ ] The article has one main spine, not several competing arguments.
+- [ ] All facts, dates, names, and numbers are from the draft or marked `[TK]`.
+- [ ] Claims that need sourcing are softened or flagged.
+- [ ] The piece has examples, not only assertions.
+- [ ] If external data is used, every number has a source and date.
+- [ ] If no data is used, that choice is intentional and appropriate to the format.
 
 ## Voice
 
-- Are AI-like scaffolds removed?
-- Is there at least one concrete actor, action, or scene early?
-- Do paragraphs vary in length?
-- Are abstract nouns replaced where concrete verbs work better?
-- Does the writer's point of view remain visible?
+- [ ] No generic AI opening.
+- [ ] No "not only X, but also Y" scaffolding.
+- [ ] No repeated paragraph rhythm for more than three paragraphs.
+- [ ] No inflated business jargon.
+- [ ] The writer's point of view is visible.
+- [ ] The ending lands instead of summarizing.
 
 ## Platform
 
-- Does the first screen work on the target platform?
-- Are headings meaningful rather than generic?
-- Are images introduced and followed up by text?
-- Is mobile reading rhythm preserved?
-- Do HTML image paths work?
-- Are captions short and useful?
-
-## Visuals
-
-- Does every visual have a job?
-- Are labels readable on mobile?
-- Is every data visual sourced?
-- Does the cover improve perceived quality?
-- Is visual style article-specific?
+- [ ] Title is specific and not clickbait.
+- [ ] Subtitle/deck gives context without repeating the title.
+- [ ] Sections are scannable.
+- [ ] Paragraphs are short enough for web reading.
+- [ ] Pull quotes, if used, are actually quotable.
+- [ ] Tags match the article, not the hoped-for audience.
+- [ ] Charts or visuals, if used, clarify the article rather than decorating it.
+- [ ] A statistics-heavy piece has the right visual type for the data.
+- [ ] A research-led piece has considered whether a hero statistical graphic would explain the system better than several plain charts.
 
 ## Publishing Note
 
 Include:
 
-- primary and alternate titles
-- subtitle/deck
-- summary or social teaser
-- source table or source appendix
-- visual list and production route
-- unresolved placeholders
-- sensitive wording cautions
-- final QA statement
+- primary title
+- alternate titles
+- subtitle
+- preview description
+- social teaser
+- suggested tags
+- unresolved `[TK]` items
+- AI-assistance disclosure note if needed

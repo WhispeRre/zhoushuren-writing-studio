@@ -1,24 +1,45 @@
-# Research And Data / 研究与数据
+# Research And Data Skill
 
-Use this module when the article needs external evidence, public statistics, policy context, market data, economic indicators, scientific claims, or factual verification.
+Use this module when the article needs external evidence, public statistics, market data, policy context, economic indicators, or factual verification.
+
+Do not use it just to decorate an essay.
 
 ## 1. When To Search
 
 Search when:
 
-- the user asks for latest, current, recent, or today
-- factual claims concern markets, companies, policy, demographics, economics, science, or technology
-- numbers materially change the argument
+- the user asks for latest/current/recent information
+- the article makes factual claims about markets, companies, policy, demographics, economics, science, or technology
+- numbers would materially change the argument
 - a chart is being considered
 - source credibility matters
 
 Do not search when:
 
-- the piece is personal reflection and does not rely on current facts
-- the point is conceptual and stable
+- the piece is primarily personal reflection
+- the point is conceptual and does not depend on current facts
 - the user explicitly says not to browse
 
-## 2. Research Output
+## 2. Source Priority
+
+Prefer:
+
+- official statistics agencies
+- company filings and annual reports
+- reputable research institutions
+- academic papers
+- platform/company documentation
+- high-quality journalism with named sources
+
+Use with caution:
+
+- SEO content
+- unsourced market-size blog posts
+- anonymous charts
+- screenshots without original links
+- AI-generated summaries
+
+## 3. Research Output
 
 Before writing, create a source table:
 
@@ -27,25 +48,38 @@ Before writing, create a source table:
 
 Rules:
 
-- keep source URLs
-- keep dates
-- preserve uncertainty
-- do not over-precision vague numbers
-- mark missing data as `[TK]`
+- Keep source URLs.
+- Keep dates.
+- Preserve uncertainty.
+- Do not over-precision vague numbers.
+- Mark missing data as `[TK]`.
 
-## 3. Research Depth
+## 4. Research Depth
 
-- Light research: 3-5 sources for fact-checking or context.
-- Standard research: 6-10 sources for evidence-backed essays.
-- Deep research: 10+ sources only when the piece is explicitly research-led.
+Light research:
 
-## 4. Writing With Data
+- 3–5 sources
+- used for fact-checking or context
+
+Standard research:
+
+- 6–10 sources
+- used for evidence-backed essays
+
+Deep research:
+
+- 10+ sources
+- used only when the piece is explicitly research-led
+
+## 5. Writing With Data
+
+Good data writing does not dump numbers.
 
 Use this order:
 
 1. question
 2. number
-3. source and date
+3. source/date
 4. plain-English interpretation
 5. limitation or caveat
 6. implication
@@ -62,20 +96,15 @@ Better:
 [Source] estimated [number] in [year]. The useful point is not the exact figure; it is that demand moved from experimental budget to operating budget.
 ```
 
-## 5. Citation Style
+## 6. Citation Style
 
-For public essays:
+For Medium/Substack-style pieces:
 
 - link naturally in the paragraph
+- avoid academic footnote clutter unless needed
 - include a source appendix for research-heavy articles
 
 For memos:
 
+- use source table or footnotes
 - keep citations close to claims
-- use source tables or footnotes
-
-For WeChat:
-
-- keep the article readable
-- collect formal source links in the note or appendix
-- never let source display break mobile rhythm

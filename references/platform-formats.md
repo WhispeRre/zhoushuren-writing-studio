@@ -1,13 +1,13 @@
-# Platform Formats / 平台格式
+# Platform Formats
 
-Choose the format before editing. Format controls structure, voice, evidence density, and visuals.
+Zhoushuren Writing Studio is not limited to Medium or Substack. Choose the format before editing.
 
 ## 1. Medium Essay
 
 Best for:
 
 - public ideas
-- personal essays with useful lessons
+- personal essays with a useful lesson
 - product or technology arguments
 - career and learning essays
 
@@ -16,9 +16,9 @@ Layout:
 - strong title
 - subtitle/deck
 - short opening
-- section headings with thought
+- clear section headings
 - occasional pull quote
-- minimal charts unless analytical
+- minimal charts unless the essay is analytical
 
 Voice:
 
@@ -37,16 +37,16 @@ Best for:
 
 Layout:
 
-- direct opening
+- more direct opening
 - optional personal note
 - fewer polished transitions
-- stronger sense of writer speaking to known readers
+- stronger sense of the writer speaking to known readers
 
 Voice:
 
 - warmer
-- conversational
-- tolerant of real unresolved questions
+- more conversational
+- more tolerant of open questions
 
 ## 3. Founder / Operator Note
 
@@ -60,23 +60,23 @@ Best for:
 Layout:
 
 - operational pain
-- failed default solution
 - decision made
 - tradeoff
-- result or open question
-- lesson without victory-lap language
+- result
+- what remains unresolved
 
 Voice:
 
 - plain
 - accountable
 - concrete
+- no victory-lap language
 
 ## 4. Executive Memo
 
 Best for:
 
-- strategy
+- internal strategy
 - investment thinking
 - decision support
 - board or leadership communication
@@ -117,7 +117,7 @@ Voice:
 
 - confident
 - fair to objections
-- memorable without theatricality
+- memorable without being theatrical
 
 ## 6. Speech / Keynote
 
@@ -125,7 +125,7 @@ Best for:
 
 - live delivery
 - founder talks
-- event remarks
+- graduation / event remarks
 - product launches
 
 Layout:
@@ -133,7 +133,7 @@ Layout:
 - spoken opening
 - story or scene
 - repeated anchor phrase
-- 3-5 beats
+- 3–5 beats
 - final image
 
 Voice:

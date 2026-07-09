@@ -1,98 +1,120 @@
-# Human Voice / 人话校验
+# Human Voice / Anti-AI Editing
 
-The goal is not to beat AI detectors. The goal is to make the piece more truthful, specific, and human.
+The goal is not to "beat detectors." The goal is to make the piece more truthful, specific, and human.
 
-## 1. Patterns To Remove
+## 1. AI-Sounding Patterns To Remove
 
 Delete or rewrite:
 
-- "在当今快速变化的时代"
-- "值得注意的是"
-- "这凸显了重要性"
-- "不仅 A, 而且 B"
-- "赋能", "重塑", "颠覆", "无缝", "全链路" when unsupported
-- brochure-like conclusions
-- evenly shaped paragraphs with the same rhythm
-- every section ending in a large abstract claim
+- "In today's fast-paced world..."
+- "It is important to note..."
+- "This highlights the importance of..."
+- "Not only X, but also Y..."
+- "By leveraging..."
+- "Unlock the power of..."
+- "A testament to..."
+- "At the end of the day..."
+- "Delve into..."
+- "Robust, seamless, transformative, cutting-edge" when unsupported
+- repeated three-part lists in every paragraph
+- symmetrical paragraphs with the same rhythm
+- conclusions that restate the article
 
-## 2. Human Moves
+## 2. Human Voice Moves
 
 Use:
 
-- one arguable judgment before structure
+- one arguable point of view before structure
+- short plain sentences when the idea is sharp
+- longer sentences when the writer is thinking through a tradeoff
 - one specific noun instead of three abstract nouns
-- concrete verbs
+- lived constraints
 - small uncertainty where the writer is genuinely unsure
-- operational detail: who clicked, signed, paid, waited, switched, or stopped
-- a grounded comparison that is accurate rather than flashy
-- shorter sentences when the judgment is sharp
-- longer sentences when the writer is working through a tradeoff
+- concrete verbs
+- sensory or operational detail
+- one surprising but accurate comparison
 
 ## 3. Point Of View Test
 
-Before rewriting, write the stance in one sentence.
+Before rewriting, write the essay's stance in one sentence.
 
 Good stances:
 
+- make a directional claim
 - name who wins, loses, pays, or changes behavior
 - admit the main uncertainty
 - can be argued against by a smart reader
-- lead to different evidence choices
 
 Weak stances:
 
 - "This trend is important."
 - "There are opportunities and challenges."
-- "仍需观察."
+- "The future remains uncertain."
 - "This article explores..."
 
-If the stance is weak, do not polish the prose yet.
+If the stance is weak, do not polish the prose yet. Rebuild the argument first.
 
 ## 4. Specificity Ladder
 
 Weak:
 
 ```text
-Teams need better collaboration to improve efficiency.
+Teams need better communication to drive alignment.
 ```
 
 Better:
 
 ```text
-The delay happened in the handoff, not in the strategy meeting.
+The handoff broke in the Slack thread, not in the strategy doc.
 ```
 
 Weak:
 
 ```text
-AI is transforming work.
+AI is transforming how people work.
 ```
 
 Better:
 
 ```text
-The first useful AI tools did not replace the weekly meeting. They made the meeting shorter.
+The first useful AI tools did not replace the meeting. They made the meeting shorter.
 ```
 
 ## 5. Read-Aloud Test
 
-Read the piece aloud. Mark any sentence where:
+Read the piece aloud.
 
+Mark any sentence where:
+
+- the mouth gets bored
 - the rhythm becomes too even
 - the writer disappears
 - a phrase sounds like a brochure
-- the paragraph says something true but dead
-- the sentence only introduces the next sentence
+- a paragraph says something technically true but emotionally dead
 
 Rewrite those lines first.
 
-## 6. Final Pass
+## 6. Detector-Aware, Not Detector-Obsessed
+
+AI detectors are unreliable. Do not optimize for a score at the cost of truth.
+
+Still, writing tends to feel less AI-like when it has:
+
+- verifiable specifics
+- personal stakes
+- uneven but intentional rhythm
+- concrete scenes
+- domain-specific constraints
+- real uncertainty
+- non-generic transitions
+
+## 7. Final Human Pass
 
 Before delivery:
 
 - remove one unnecessary abstraction per section
 - replace weak verbs with concrete verbs
-- cut paragraphs that only transition
+- cut any paragraph that only introduces the next paragraph
 - vary paragraph length
-- add a grounded example where the argument floats
-- make sure the ending could only belong to this piece
+- add one grounded example where the argument floats
+- make sure the ending could only belong to this essay
