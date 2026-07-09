@@ -1,7 +1,7 @@
 # 周树人写作工坊
 
 <p align="center">
-  <img src="assets/zhoushuren-logo.svg" alt="Zhoushuren Writing Studio logo" width="260">
+  <img src="assets/zhoushuren-logo.png" alt="Zhoushuren Writing Studio logo" width="260">
 </p>
 
 周树人写作工坊是一套面向 AI agent 的写作与出版工作流，用来生产可发布的中文和英文内容。

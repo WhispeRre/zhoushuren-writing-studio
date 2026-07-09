@@ -3,7 +3,7 @@
 [中文说明](README.zh-CN.md)
 
 <p align="center">
-  <img src="assets/zhoushuren-logo.svg" alt="Zhoushuren Writing Studio logo" width="260">
+  <img src="assets/zhoushuren-logo.png" alt="Zhoushuren Writing Studio logo" width="260">
 </p>
 
 Zhoushuren Writing Studio is an agent-ready editorial system for producing publish-ready writing in Chinese and English.
